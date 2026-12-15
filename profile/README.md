@@ -31,6 +31,12 @@ Download the setup file (`imet-<version>-setup.exe`) from the **Assets** section
 > [!NOTE]
 > IMET Offline is currently available for Windows only. Previous versions can be found on the [releases page](https://github.com/imettool/imet-offline/releases).
 
+## Feedback and Issue Reporting
+
+Have you encountered a problem while using IMET Offline? Please read [How to report an issue](https://github.com/imettool/imet-core/wiki/How-to-report-on-issues) in our Wiki, which explains how to contact us and what information to include in your report.
+
+Suggestions and general feedback are also welcome.
+
 ## Repository Ecosystem
 
 The IMET platform is organized across multiple repositories. The **imet-core** library contains all assessment logic and is shared by host applications
