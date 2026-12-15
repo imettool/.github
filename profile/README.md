@@ -22,6 +22,15 @@ and in buffer areas of Protected Areas. The IMET conserved areas tool:
 - Empowers local communities for effective conservation
 - Encourages participation from local communities, government agencies, and NGOs, fostering collaboration and shared responsibility
 
+## Download IMET Offline
+
+Download the setup file (`imet-<version>-setup.exe`) from the **Assets** section of the latest release:
+
+**[Download the latest release of IMET Offline](https://github.com/imettool/imet-offline/releases/latest)**
+
+> [!NOTE]
+> IMET Offline is currently available for Windows only. Previous versions can be found on the [releases page](https://github.com/imettool/imet-offline/releases).
+
 ## Repository Ecosystem
 
 The IMET platform is organized across multiple repositories. The **imet-core** library contains all assessment logic and is shared by host applications
