@@ -25,7 +25,7 @@ and in buffer areas of Protected Areas. The IMET conserved areas tool:
 ## Download IMET Offline
 
 <!-- Update the version number in the link below (label and URL) whenever a new release is published. -->
-**[Download IMET Offline 3.1.1 for Windows](https://github.com/imettool/imet-offline/releases/download/v3.1.1/imet-3.1.1-setup.exe)**
+**[Download IMET Offline 3.2.0 for Windows](https://github.com/imettool/imet-offline/releases/download/v3.2.0/imet-3.2.0-setup.exe)**
 
 Once the download is complete, open the file to start the installation.
 
